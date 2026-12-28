@@ -3,9 +3,10 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Строитель на час — мастера по строительным, монтажным и ремонтным работам. Честный прайс от, удобный расчёт и быстрая заявка во ВКонтакте.">
+  <meta name="description" content="Ремонт-Строй33 — мастера по строительным, монтажным и ремонтным работам. Честный прайс от, удобный расчёт и быстрая заявка во ВКонтакте.">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none';">
-  <title>Строитель на час — строительные, монтажные и ремонтные работы</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 36 36' fill='none'%3E%3Crect width='36' height='36' rx='9' fill='%231C1B19'/%3E%3Cpath d='M8 17.5L18 9.5L28 17.5' stroke='%23FFFFFF' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3Cpath d='M11.5 18V26.5H24.5V18' stroke='%23FFFFFF' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3Crect x='15.2' y='19.6' width='5.6' height='6.9' rx='1' fill='%23E26332'/%3E%3C/svg%3E">
+  <title>Ремонт-Строй33 — строительные, монтажные и ремонтные работы</title>
   <style>
     :root {
       --bg: #F5F3EE;
@@ -132,21 +133,37 @@
       width: 34px;
       height: 34px;
       border-radius: 9px;
-      background: var(--ink);
-      color: #FFFFFF;
-      display: grid;
-      place-items: center;
+      display: block;
       flex-shrink: 0;
+      overflow: hidden;
     }
 
     .brand-mark svg {
-      width: 18px;
-      height: 18px;
-      stroke: currentColor;
-      fill: none;
-      stroke-width: 2;
-      stroke-linecap: round;
-      stroke-linejoin: round;
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .brand-mark-sm {
+      width: 28px;
+      height: 28px;
+      border-radius: 7px;
+      display: block;
+      flex-shrink: 0;
+      overflow: hidden;
+    }
+
+    .brand-mark-sm svg {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    .drawer-brand-lockup,
+    .footer-brand-lockup {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
     }
 
     .nav-links {
@@ -1787,11 +1804,6 @@
         border-radius: 8px;
       }
 
-      .brand-mark svg {
-        width: 16px;
-        height: 16px;
-      }
-
       .header-phone,
       .header-vk-btn {
         display: none;
@@ -2077,11 +2089,14 @@
     <div class="container header-inner">
       <a class="brand" href="#top" id="brand-logo-link">
         <span class="brand-mark" aria-hidden="true">
-          <svg viewBox="0 0 24 24">
-            <path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L4 17v3h3l5.3-5.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-2.4 2.6-2.6Z"></path>
+          <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="36" height="36" rx="9" fill="#1C1B19"></rect>
+            <path d="M8 17.5L18 9.5L28 17.5" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M11.5 18V26.5H24.5V18" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path>
+            <rect x="15.2" y="19.6" width="5.6" height="6.9" rx="1" fill="#E26332"></rect>
           </svg>
         </span>
-        <span id="header-brand-name">Строитель на час</span>
+        <span id="header-brand-name">Ремонт-Строй33</span>
       </a>
 
       <nav class="nav-links" aria-label="Основная навигация">
@@ -2117,9 +2132,19 @@
     <div class="mobile-drawer-panel" role="dialog" aria-modal="true" aria-label="Мобильное меню">
       <div class="sheet-handle" aria-hidden="true"></div>
       <div class="drawer-head">
-        <div>
-          <strong id="drawer-brand-name">Строитель на час</strong>
-          <span class="drawer-head-sub" id="drawer-hours">Ежедневно</span>
+        <div class="drawer-brand-lockup">
+          <span class="brand-mark-sm" aria-hidden="true">
+            <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <rect width="36" height="36" rx="9" fill="#1C1B19"></rect>
+              <path d="M8 17.5L18 9.5L28 17.5" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path>
+              <path d="M11.5 18V26.5H24.5V18" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path>
+              <rect x="15.2" y="19.6" width="5.6" height="6.9" rx="1" fill="#E26332"></rect>
+            </svg>
+          </span>
+          <div>
+            <strong id="drawer-brand-name">Ремонт-Строй33</strong>
+            <span class="drawer-head-sub" id="drawer-hours">Ежедневно</span>
+          </div>
         </div>
         <button class="icon-close" type="button" id="drawer-close-btn" aria-label="Закрыть меню">×</button>
       </div>
@@ -2155,7 +2180,7 @@
             <span class="status-dot" aria-hidden="true"></span>
             <span id="hero-hours">Ежедневно с 08:00 до 22:00</span>
           </div>
-          <h1 id="hero-title">Строитель на час</h1>
+          <h1 id="hero-title">Ремонт-Строй33</h1>
           <p class="hero-slogan" id="hero-slogan"></p>
 
           <ul class="hero-checklist">
@@ -2351,9 +2376,19 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <div>
-        <strong id="footer-brand-name">Строитель на час</strong>
-        <span id="footer-year"></span>
+      <div class="footer-brand-lockup">
+        <span class="brand-mark-sm" aria-hidden="true">
+          <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="36" height="36" rx="9" fill="#1C1B19"></rect>
+            <path d="M8 17.5L18 9.5L28 17.5" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path>
+            <path d="M11.5 18V26.5H24.5V18" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"></path>
+            <rect x="15.2" y="19.6" width="5.6" height="6.9" rx="1" fill="#E26332"></rect>
+          </svg>
+        </span>
+        <div>
+          <strong id="footer-brand-name">Ремонт-Строй33</strong>
+          <span id="footer-year"></span>
+        </div>
       </div>
       <p class="footer-disclaimer" id="footer-disclaimer"></p>
     </div>
@@ -2563,7 +2598,7 @@
         return;
       }
 
-      const brandName = sanitizeText(rawConfig.brandName, 80, false) || 'Строитель на час';
+      const brandName = sanitizeText(rawConfig.brandName, 80, false) || 'Ремонт-Строй33';
       const slogan = sanitizeText(rawConfig.slogan, 240, false);
       const workArea = sanitizeText(rawConfig.workArea, 160, false);
       const workHours = sanitizeText(rawConfig.workHours, 100, false);
